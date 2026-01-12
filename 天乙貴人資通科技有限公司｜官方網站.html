@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>天乙貴人資通科技有限公司</title>
+  <meta name="description" content="天乙貴人資通科技有限公司提供智慧居家、農地魚塭太陽能智慧監控、水質監測，以及桌上型與筆記型電腦維修組裝等專業服務。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary:#0f766e; /* teal */
+      --secondary:#0ea5a5;
+      --dark:#0f172a;
+      --light:#f8fafc;
+      --muted:#64748b;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Noto Sans TC',system-ui,-apple-system; color:var(--dark); background:var(--light);}
+    header{background:linear-gradient(135deg,#0f766e,#22d3ee); color:white;}
+    .container{max-width:1200px; margin:auto; padding:24px}
+    .hero{display:grid; grid-template-columns:1.2fr .8fr; gap:24px; align-items:center}
+    .hero h1{font-size:40px; margin:0 0 12px}
+    .hero p{font-size:18px; line-height:1.6}
+    .badge{display:inline-block; padding:6px 10px; background:rgba(255,255,255,.15); border-radius:999px; margin-right:8px}
+    nav{display:flex; justify-content:space-between; align-items:center}
+    nav a{color:white; text-decoration:none; margin-left:16px; font-weight:600}
+    section{padding:56px 0}
+    h2{font-size:32px; margin:0 0 16px}
+    .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px}
+    .card{background:white; border-radius:16px; padding:24px; box-shadow:0 10px 30px rgba(2,6,23,.08)}
+    .card img{width:100%; height:180px; object-fit:cover; border-radius:12px; margin-bottom:16px}
+    .pill{display:inline-block; padding:6px 12px; border-radius:999px; background:#e6fffa; color:#065f46; font-size:14px; margin:4px 6px 0 0}
+    .list li{margin:8px 0}
+    .cta{background:#020617; color:white}
+    .cta .container{display:flex; align-items:center; justify-content:space-between; gap:16px}
+    .btn{background:#22d3ee; color:#020617; padding:12px 18px; border-radius:10px; text-decoration:none; font-weight:700}
+    footer{background:#020617; color:#94a3b8}
+    footer a{color:#94a3b8; text-decoration:none}
+    @media(max-width:900px){
+      .hero{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .cta .container{flex-direction:column; align-items:flex-start}
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <nav>
+      <strong>天乙貴人資通科技有限公司</strong>
+      <div>
+        <a href="#smart-home">智慧居家</a>
+        <a href="#solar">智慧農漁監控</a>
+        <a href="#it">電腦維修</a>
+      </div>
+    </nav>
+    <div class="hero">
+      <div>
+        <span class="badge">智慧 × 安全 × 效率</span>
+        <h1>整合式智慧科技解決方案</h1>
+        <p>我們專注於<strong>智慧居家安全</strong>、<strong>農地魚塭太陽能智慧監控</strong>與<strong>電腦維修組裝</strong>三大服務，協助家庭、農漁業與企業提升安全性、效率與穩定度。</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581091012184-5c7f9c7a8b1c?q=80&w=1200&auto=format&fit=crop" alt="Smart Technology" />
+        <p class="muted">專業規劃・穩定部署・長期維運</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="smart-home">
+  <div class="container">
+    <h2>智慧居家系統</h2>
+    <p>以感測、即時通報與雲端整合為核心，打造適合長者與家庭的安全防護網。</p>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1597764699513-7bdfc43b6b30?q=80&w=1200&auto=format&fit=crop" alt="Fall Detection" />
+        <h3>老人跌倒偵測</h3>
+        <ul class="list">
+          <li>AI 行為辨識，自動判斷跌倒事件</li>
+          <li>即時推播家屬與照護人員</li>
+          <li>可整合緊急求助按鈕</li>
+        </ul>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7?q=80&w=1200&auto=format&fit=crop" alt="Gas Detection" />
+        <h3>瓦斯偵測</h3>
+        <ul class="list">
+          <li>天然氣 / 液化石油氣即時監測</li>
+          <li>異常自動警報與手機通知</li>
+          <li>可聯動電磁閥關閉氣源</li>
+        </ul>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1556905055-8f358a7a47b2?q=80&w=1200&auto=format&fit=crop" alt="CO Detection" />
+        <h3>一氧化碳偵測</h3>
+        <ul class="list">
+          <li>高靈敏 CO 感測模組</li>
+          <li>預防燃燒不完全中毒風險</li>
+          <li>雲端歷史數據查詢</li>
+        </ul>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1200&auto=format&fit=crop" alt="Smoke Detection" />
+        <h3>煙霧偵測</h3>
+        <ul class="list">
+          <li>光電式煙霧感測</li>
+          <li>火災初期即時告警</li>
+          <li>可整合社區或大樓系統</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="solar" style="background:#f1f5f9">
+  <div class="container">
+    <h2>農地魚塭太陽能智慧監控</h2>
+    <p>結合太陽能、感測器與遠端 App，實現低人力、高可靠的農漁業管理。</p>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop" alt="Solar Monitoring" />
+        <h3>太陽能發電與設備監控</h3>
+        <ul class="list">
+          <li>即時發電量、設備狀態回傳</li>
+          <li>異常告警與維運通知</li>
+          <li>適用農地、魚塭與偏遠場域</li>
+        </ul>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?q=80&w=1200&auto=format&fit=crop" alt="Remote Control" />
+        <h3>遠端灑水與抽水控制</h3>
+        <ul class="list">
+          <li>手機 App 即時啟停設備</li>
+          <li>排程與自動化控制</li>
+          <li>降低人力與巡檢成本</li>
+        </ul>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1581091215367-59ab6cfdc6b6?q=80&w=1200&auto=format&fit=crop" alt="Water Quality" />
+        <h3>水質監控</h3>
+        <ul class="list">
+          <li>pH、溶氧、溫度等參數監測</li>
+          <li>異常即時告警</li>
+          <li>長期數據分析輔助決策</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="it">
+  <div class="container">
+    <h2>桌上型與筆記型電腦維修與組裝</h2>
+    <p>提供企業與個人用戶穩定、專業且透明的 IT 服務。</p>
+    <div class="grid">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop" alt="PC Repair" />
+        <h3>電腦維修</h3>
+        <ul class="list">
+          <li>硬體檢測與故障排除</li>
+          <li>系統安裝與資料備份</li>
+          <li>企業與個人皆適用</li>
+        </ul>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?q=80&w=1200&auto=format&fit=crop" alt="PC Build" />
+        <h3>電腦組裝</h3>
+        <ul class="list">
+          <li>依需求客製化規格</li>
+          <li>高效能、穩定散熱設計</li>
+          <li>測試與保固建議</li>
+        </ul>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1556761175-4b46a572b786?q=80&w=1200&auto=format&fit=crop" alt="IT Support" />
+        <h3>技術諮詢</h3>
+        <ul class="list">
+          <li>設備選型建議</li>
+          <li>中小企業 IT 架構規劃</li>
+          <li>長期維護支援</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <div>
+      <h2>與我們合作，打造更安全與智慧的未來</h2>
+      <p>歡迎聯絡天乙貴人資通科技有限公司，了解最適合您的解決方案。</p>
+    </div>
+    <a class="btn" href="mailto:service@example.com">聯絡我們</a>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>© 2026 天乙貴人資通科技有限公司｜All Rights Reserved.</p>
+    <p>地址、電話、Email 可於正式上線時補齊</p>
+  </div>
+</footer>
+</body>
+</html>
